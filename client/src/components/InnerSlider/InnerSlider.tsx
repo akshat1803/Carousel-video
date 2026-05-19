@@ -30,7 +30,9 @@ function InnerSlider({ videos, initialIndex, onClose }: Props) {
   }, [activeIndex]);
 
   return (
-    <div className="fixed inset-0 bg-black z-50 flex flex-col">
+    <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center">
+
+      {/* Close */}
       <button
         onClick={onClose}
         className="absolute top-4 left-4 z-50 text-white text-xl bg-black/40 backdrop-blur-sm rounded-full w-10 h-10 flex items-center justify-center hover:bg-black/60 transition-colors"
@@ -38,13 +40,33 @@ function InnerSlider({ videos, initialIndex, onClose }: Props) {
         ✕
       </button>
 
+      {/* Counter */}
       <p className="absolute top-4 right-4 z-50 text-white/70 text-sm bg-black/40 px-3 py-1 rounded-full">
         {activeIndex + 1} / {videos.length}
       </p>
 
+      {/* Desktop prev arrow */}
+      <button
+        onClick={() => setActiveIndex((i) => Math.max(i - 1, 0))}
+        disabled={activeIndex === 0}
+        className="hidden sm:flex absolute left-4 z-50 text-white bg-white/20 backdrop-blur-sm rounded-full w-10 h-10 items-center justify-center disabled:opacity-30 hover:bg-white/30 transition-colors"
+      >
+        ‹
+      </button>
+
+      {/* Desktop next arrow */}
+      <button
+        onClick={() => setActiveIndex((i) => Math.min(i + 1, videos.length - 1))}
+        disabled={activeIndex === videos.length - 1}
+        className="hidden sm:flex absolute right-4 z-50 text-white bg-white/20 backdrop-blur-sm rounded-full w-10 h-10 items-center justify-center disabled:opacity-30 hover:bg-white/30 transition-colors"
+      >
+        ›
+      </button>
+
+      {/* 9:16 reel container — horizontal swipe */}
       <div
         ref={containerRef}
-        className="flex h-full overflow-x-auto snap-x snap-mandatory gap-4 px-[15%] py-4"
+        className="flex h-full items-center overflow-x-auto snap-x snap-mandatory gap-3"
         style={{ scrollbarWidth: "none" }}
       >
         {videos.map((video, index) => {
@@ -52,34 +74,29 @@ function InnerSlider({ videos, initialIndex, onClose }: Props) {
           return (
             <div
               key={video.id}
-              className="flex-shrink-0 w-full h-full snap-center"
+              className="flex-shrink-0 snap-center flex items-center justify-center"
+              style={{ width: "100vw" }}
               onClick={() => setActiveIndex(index)}
             >
-              {isNear ? (
-                <VideoSlide video={video} isActive={index === activeIndex} />
-              ) : (
-                <div className="w-full h-full bg-gray-900 rounded-2xl" />
-              )}
+              {/* 9:16 aspect ratio card */}
+              <div
+                className="relative rounded-2xl overflow-hidden bg-black"
+                style={{
+                  height: "min(90vh, 100vw * 16 / 9)",
+                  width: "min(calc(90vh * 9 / 16), 90vw)",
+                  maxHeight: "90vh",
+                  maxWidth: "420px",
+                }}
+              >
+                {isNear ? (
+                  <VideoSlide video={video} isActive={index === activeIndex} />
+                ) : (
+                  <div className="w-full h-full bg-gray-900" />
+                )}
+              </div>
             </div>
           );
         })}
-      </div>
-
-      <div className="absolute bottom-6 left-0 right-0 flex justify-center gap-6 z-50">
-        <button
-          onClick={() => setActiveIndex((i) => Math.max(i - 1, 0))}
-          disabled={activeIndex === 0}
-          className="text-white bg-white/20 backdrop-blur-sm rounded-full px-6 py-2 disabled:opacity-30 hover:bg-white/30 transition-colors"
-        >
-          ← Prev
-        </button>
-        <button
-          onClick={() => setActiveIndex((i) => Math.min(i + 1, videos.length - 1))}
-          disabled={activeIndex === videos.length - 1}
-          className="text-white bg-white/20 backdrop-blur-sm rounded-full px-6 py-2 disabled:opacity-30 hover:bg-white/30 transition-colors"
-        >
-          Next →
-        </button>
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 import axios from "axios";
 import { Video, LikePayload, SharePayload } from "../types";
 
-const BASE_URL = import.meta.env.VITE_API_URL as string;
+const BASE_URL = import.meta.env.VITE_API_URL ?? "/api";
 
 export const fetchVideos = async (): Promise<Video[]> => {
   const { data } = await axios.get(`${BASE_URL}/videos`);

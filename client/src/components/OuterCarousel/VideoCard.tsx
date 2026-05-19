@@ -9,7 +9,7 @@ interface Props {
 function VideoCard({ video, onClick }: Props){
   return (
     <div
-      className="flex-shrink-0 w-40 h-72 rounded-xl overflow-hidden cursor-pointer snap-center relative group"
+      className="flex-shrink-0 w-32 h-56 sm:w-40 sm:h-72 rounded-xl overflow-hidden cursor-pointer snap-center relative group"
       onClick={onClick}
     >
       <img

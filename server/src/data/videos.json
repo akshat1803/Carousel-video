@@ -1,302 +1,512 @@
 [
   {
     "id": "vid_001",
-    "title": "Ocean Waves at Sunset",
-    "description": "Peaceful ocean waves crashing on shore at golden hour",
-    "url": "https://cdn.pixabay.com/video/2015/08/08/81-135736551_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072821_1280.jpg",
-    "likes": 128,
-    "shares": 34,
-    "createdAt": "2024-01-01T10:00:00Z"
+    "title": "Customer Review #1",
+    "description": "Real customer video by cottonbro studio",
+    "thumbnail": "https://images.pexels.com/videos/5822280/pexels-photo-5822280.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 34,
+    "likes": 293,
+    "shares": 28,
+    "createdAt": "2026-05-11T08:17:19.180Z",
+    "credit": {
+      "author": "cottonbro studio",
+      "url": "https://www.pexels.com/@cottonbro",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_001.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/5822280/5822280-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_002",
-    "title": "City Lights Time Lapse",
-    "description": "Stunning city lights in fast motion",
-    "url": "https://cdn.pixabay.com/video/2016/12/30/7090-198122340_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/23/15/48/audience-1853662_1280.jpg",
-    "likes": 245,
-    "shares": 67,
-    "createdAt": "2024-01-02T11:00:00Z"
+    "title": "Customer Review #2",
+    "description": "Real customer video by cottonbro studio",
+    "thumbnail": "https://images.pexels.com/videos/10188741/pexels-photo-10188741.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 20,
+    "likes": 229,
+    "shares": 23,
+    "createdAt": "2026-05-04T08:17:20.729Z",
+    "credit": {
+      "author": "cottonbro studio",
+      "url": "https://www.pexels.com/@cottonbro",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_002.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/10188741/10188741-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_003",
-    "title": "Nature Forest Walk",
-    "description": "A calm walk through a beautiful green forest",
-    "url": "https://cdn.pixabay.com/video/2023/07/27/173141-849265716_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072821_1280.jpg",
-    "likes": 312,
-    "shares": 89,
-    "createdAt": "2024-01-03T09:15:00Z"
+    "title": "Customer Review #3",
+    "description": "Real customer video by Airam Dato-on",
+    "thumbnail": "https://images.pexels.com/videos/33191884/pexels-photo-33191884.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 8,
+    "likes": 261,
+    "shares": 66,
+    "createdAt": "2026-05-17T08:17:21.256Z",
+    "credit": {
+      "author": "Airam Dato-on",
+      "url": "https://www.pexels.com/@airamdphoto",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_003.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/33191884/14145338_360_640_24fps.mp4"
   },
   {
     "id": "vid_004",
-    "title": "Mountain Sunrise",
-    "description": "Breathtaking sunrise over snow-capped mountains",
-    "url": "https://cdn.pixabay.com/video/2021/08/05/83759-582469411_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/02/01/22/02/mountain-2034297_1280.jpg",
-    "likes": 189,
-    "shares": 45,
-    "createdAt": "2024-01-04T06:30:00Z"
+    "title": "Customer Review #4",
+    "description": "Real customer video by khezez  | خزاز",
+    "thumbnail": "https://images.pexels.com/videos/35088451/pexels-photo-35088451.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 54,
+    "likes": 264,
+    "shares": 20,
+    "createdAt": "2026-05-05T08:17:21.306Z",
+    "credit": {
+      "author": "khezez  | خزاز",
+      "url": "https://www.pexels.com/@khezez",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_004.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/35088451/14864618_360_640_25fps.mp4"
   },
   {
     "id": "vid_005",
-    "title": "Rain on Window",
-    "description": "Satisfying rain drops trickling down a glass window",
-    "url": "https://cdn.pixabay.com/video/2020/07/26/45972-444867137_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_1280.jpg",
-    "likes": 421,
-    "shares": 112,
-    "createdAt": "2024-01-05T17:45:00Z"
+    "title": "Customer Review #5",
+    "description": "Real customer video by RDNE Stock project",
+    "thumbnail": "https://images.pexels.com/videos/6784528/pexels-photo-6784528.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 14,
+    "likes": 199,
+    "shares": 46,
+    "createdAt": "2026-05-06T08:17:21.633Z",
+    "credit": {
+      "author": "RDNE Stock project",
+      "url": "https://www.pexels.com/@rdne",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_005.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6784528/6784528-sd_240_426_30fps.mp4"
   },
   {
     "id": "vid_006",
-    "title": "Coffee Brewing",
-    "description": "Morning coffee being brewed in a glass pot",
-    "url": "https://cdn.pixabay.com/video/2020/04/06/35017-406623682_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/11/29/18/15/coffee-2986758_1280.jpg",
-    "likes": 533,
-    "shares": 78,
-    "createdAt": "2024-01-06T08:00:00Z"
+    "title": "Customer Review #6",
+    "description": "Real customer video by iddea photo",
+    "thumbnail": "https://images.pexels.com/videos/27982023/pexels-photo-27982023.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 8,
+    "likes": 87,
+    "shares": 54,
+    "createdAt": "2026-05-15T08:17:22.852Z",
+    "credit": {
+      "author": "iddea photo",
+      "url": "https://www.pexels.com/@alena",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_006.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/27982023/12280892_360_640_50fps.mp4"
   },
   {
     "id": "vid_007",
-    "title": "Fire Flames",
-    "description": "Mesmerizing close-up of dancing fire flames",
-    "url": "https://cdn.pixabay.com/video/2016/09/09/5155-182856572_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2019/02/14/16/43/bonfire-3996209_1280.jpg",
-    "likes": 267,
-    "shares": 55,
-    "createdAt": "2024-01-07T20:00:00Z"
+    "title": "Customer Review #7",
+    "description": "Real customer video by iddea photo",
+    "thumbnail": "https://images.pexels.com/videos/28542304/pexels-photo-28542304.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 6,
+    "likes": 287,
+    "shares": 23,
+    "createdAt": "2026-05-16T08:17:23.179Z",
+    "credit": {
+      "author": "iddea photo",
+      "url": "https://www.pexels.com/@alena",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_007.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/28542304/12414553_360_640_50fps.mp4"
   },
   {
     "id": "vid_008",
-    "title": "Waterfall Cascade",
-    "description": "Crystal clear water falling down mossy rocks",
-    "url": "https://cdn.pixabay.com/video/2021/06/25/78823-566940804_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/08/05/09/39/waterfall-1571851_1280.jpg",
-    "likes": 398,
-    "shares": 93,
-    "createdAt": "2024-01-08T12:00:00Z"
+    "title": "Customer Review #8",
+    "description": "Real customer video by MART  PRODUCTION",
+    "thumbnail": "https://images.pexels.com/videos/8431902/pexels-photo-8431902.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 28,
+    "likes": 242,
+    "shares": 24,
+    "createdAt": "2026-05-14T08:17:23.228Z",
+    "credit": {
+      "author": "MART  PRODUCTION",
+      "url": "https://www.pexels.com/@mart-production",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_008.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/8431902/8431902-sd_338_640_25fps.mp4"
   },
   {
     "id": "vid_009",
-    "title": "Star Trail Night Sky",
-    "description": "Beautiful milky way star trail over open landscape",
-    "url": "https://cdn.pixabay.com/video/2016/08/04/4631-178498427_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg",
-    "likes": 612,
-    "shares": 145,
-    "createdAt": "2024-01-09T22:30:00Z"
+    "title": "Customer Review #9",
+    "description": "Real customer video by Frank Litschel",
+    "thumbnail": "https://images.pexels.com/videos/36581779/35-mm-4k-vertical-blue-dress-shirt-expressive-portrait-36581779.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 13,
+    "likes": 409,
+    "shares": 39,
+    "createdAt": "2026-05-13T08:17:24.241Z",
+    "credit": {
+      "author": "Frank Litschel",
+      "url": "https://www.pexels.com/@frawali-studios",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_009.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/36581779/15510060_360_640_30fps.mp4"
   },
   {
     "id": "vid_010",
-    "title": "Flower Blooming",
-    "description": "A flower blooming in fast motion time lapse",
-    "url": "https://cdn.pixabay.com/video/2020/03/10/33012-396617773_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2018/04/05/14/15/flower-3292932_1280.jpg",
-    "likes": 174,
-    "shares": 38,
-    "createdAt": "2024-01-10T09:00:00Z"
+    "title": "Customer Review #10",
+    "description": "Real customer video by SHVETS production",
+    "thumbnail": "https://images.pexels.com/videos/8410600/abandoned-adult-beautiful-brunette-8410600.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 11,
+    "likes": 219,
+    "shares": 68,
+    "createdAt": "2026-04-23T08:17:24.317Z",
+    "credit": {
+      "author": "SHVETS production",
+      "url": "https://www.pexels.com/@shvets-production",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_010.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/8410600/8410600-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_011",
-    "title": "Busy City Street",
-    "description": "People walking on a busy downtown street",
-    "url": "https://cdn.pixabay.com/video/2015/08/08/81-135736551_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/23/15/48/audience-1853662_1280.jpg",
-    "likes": 489,
-    "shares": 101,
-    "createdAt": "2024-01-11T13:00:00Z"
+    "title": "Customer Review #11",
+    "description": "Real customer video by Tima Miroshnichenko",
+    "thumbnail": "https://images.pexels.com/videos/6763107/pexels-photo-6763107.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 16,
+    "likes": 439,
+    "shares": 98,
+    "createdAt": "2026-04-30T08:17:26.197Z",
+    "credit": {
+      "author": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/@tima-miroshnichenko",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_011.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6763107/6763107-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_012",
-    "title": "Beach Sunset",
-    "description": "Golden sunset reflecting on calm beach water",
-    "url": "https://cdn.pixabay.com/video/2020/07/26/45972-444867137_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/09/14/11/07/beach-2749569_1280.jpg",
-    "likes": 322,
-    "shares": 72,
-    "createdAt": "2024-01-12T18:30:00Z"
+    "title": "Customer Review #12",
+    "description": "Real customer video by Ron Lach",
+    "thumbnail": "https://images.pexels.com/videos/8154848/pexels-photo-8154848.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 33,
+    "likes": 212,
+    "shares": 46,
+    "createdAt": "2026-05-10T08:17:26.262Z",
+    "credit": {
+      "author": "Ron Lach",
+      "url": "https://www.pexels.com/@ron-lach",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_012.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/8154848/8154848-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_013",
-    "title": "Abstract Particles",
-    "description": "Glowing particles floating in dark space",
-    "url": "https://cdn.pixabay.com/video/2016/12/30/7090-198122340_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/08/30/01/05/milky-way-2695569_1280.jpg",
-    "likes": 201,
-    "shares": 49,
-    "createdAt": "2024-01-13T21:00:00Z"
+    "title": "Customer Review #13",
+    "description": "Real customer video by MART  PRODUCTION",
+    "thumbnail": "https://images.pexels.com/videos/8075696/pexels-photo-8075696.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 29,
+    "likes": 344,
+    "shares": 89,
+    "createdAt": "2026-05-12T08:17:27.226Z",
+    "credit": {
+      "author": "MART  PRODUCTION",
+      "url": "https://www.pexels.com/@mart-production",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_013.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/8075696/8075696-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_014",
-    "title": "Green Fields",
-    "description": "Lush green rolling hills in the countryside",
-    "url": "https://cdn.pixabay.com/video/2023/07/27/173141-849265716_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/09/09/16/05/forest-931706_1280.jpg",
-    "likes": 356,
-    "shares": 82,
-    "createdAt": "2024-01-14T07:00:00Z"
+    "title": "Customer Review #14",
+    "description": "Real customer video by George Milton",
+    "thumbnail": "https://images.pexels.com/videos/6948595/pexels-photo-6948595.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 10,
+    "likes": 369,
+    "shares": 22,
+    "createdAt": "2026-05-07T08:17:29.607Z",
+    "credit": {
+      "author": "George Milton",
+      "url": "https://www.pexels.com/@george-milton",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_014.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6948595/6948595-sd_240_426_24fps.mp4"
   },
   {
     "id": "vid_015",
-    "title": "Candlelight Flicker",
-    "description": "A candle flickering in a dark room",
-    "url": "https://cdn.pixabay.com/video/2016/09/09/5155-182856572_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2019/11/14/09/17/candle-4626501_1280.jpg",
-    "likes": 278,
-    "shares": 61,
-    "createdAt": "2024-01-15T19:00:00Z"
+    "title": "Customer Review #15",
+    "description": "Real customer video by George Milton",
+    "thumbnail": "https://images.pexels.com/videos/6944274/pexels-photo-6944274.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 10,
+    "likes": 246,
+    "shares": 12,
+    "createdAt": "2026-05-13T08:17:30.922Z",
+    "credit": {
+      "author": "George Milton",
+      "url": "https://www.pexels.com/@george-milton",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_015.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6944274/6944274-sd_240_426_24fps.mp4"
   },
   {
     "id": "vid_016",
-    "title": "Cooking in Kitchen",
-    "description": "Fresh vegetables being chopped and cooked",
-    "url": "https://cdn.pixabay.com/video/2020/04/06/35017-406623682_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/21/14/53/chicken-1845365_1280.jpg",
-    "likes": 445,
-    "shares": 95,
-    "createdAt": "2024-01-16T12:30:00Z"
+    "title": "Customer Review #16",
+    "description": "Real customer video by Hanna Pad",
+    "thumbnail": "https://images.pexels.com/videos/12433200/beauty-blog-blogger-blogging-12433200.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 14,
+    "likes": 462,
+    "shares": 91,
+    "createdAt": "2026-04-28T08:17:32.203Z",
+    "credit": {
+      "author": "Hanna Pad",
+      "url": "https://www.pexels.com/@anna-nekrashevich",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_016.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/12433200/12433200-sd_240_426_30fps.mp4"
   },
   {
     "id": "vid_017",
-    "title": "Snow Falling",
-    "description": "Heavy snowflakes falling in slow motion",
-    "url": "https://cdn.pixabay.com/video/2021/08/05/83759-582469411_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072821_1280.jpg",
-    "likes": 388,
-    "shares": 84,
-    "createdAt": "2024-01-17T15:00:00Z"
+    "title": "Customer Review #17",
+    "description": "Real customer video by George Milton",
+    "thumbnail": "https://images.pexels.com/videos/6948577/pexels-photo-6948577.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 10,
+    "likes": 287,
+    "shares": 73,
+    "createdAt": "2026-05-13T08:17:32.445Z",
+    "credit": {
+      "author": "George Milton",
+      "url": "https://www.pexels.com/@george-milton",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_017.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6948577/6948577-sd_240_426_24fps.mp4"
   },
   {
     "id": "vid_018",
-    "title": "Underwater Coral",
-    "description": "Vibrant coral reef with colorful fish",
-    "url": "https://cdn.pixabay.com/video/2021/06/25/78823-566940804_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/08/05/09/39/waterfall-1571851_1280.jpg",
-    "likes": 521,
-    "shares": 118,
-    "createdAt": "2024-01-18T10:00:00Z"
+    "title": "Customer Review #18",
+    "description": "Real customer video by www.kaboompics.com",
+    "thumbnail": "https://images.pexels.com/videos/7311588/pexels-photo-7311588.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 8,
+    "likes": 190,
+    "shares": 43,
+    "createdAt": "2026-05-01T08:17:33.581Z",
+    "credit": {
+      "author": "www.kaboompics.com",
+      "url": "https://www.pexels.com/@karola-g",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_018.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7311588/7311588-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_019",
-    "title": "Lightning Storm",
-    "description": "Dramatic lightning bolts over a dark sky",
-    "url": "https://cdn.pixabay.com/video/2016/08/04/4631-178498427_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/08/10/14/19/lightning-2621177_1280.jpg",
-    "likes": 634,
-    "shares": 157,
-    "createdAt": "2024-01-19T23:00:00Z"
+    "title": "Customer Review #19",
+    "description": "Real customer video by Angela Roma",
+    "thumbnail": "https://images.pexels.com/videos/7316401/pexels-photo-7316401.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 10,
+    "likes": 274,
+    "shares": 20,
+    "createdAt": "2026-04-25T08:17:34.332Z",
+    "credit": {
+      "author": "Angela Roma",
+      "url": "https://www.pexels.com/@angela-roma",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_019.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7316401/7316401-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_020",
-    "title": "Autumn Leaves",
-    "description": "Colorful autumn leaves falling from trees",
-    "url": "https://cdn.pixabay.com/video/2020/03/10/33012-396617773_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2019/10/04/07/27/maple-leaf-4523870_1280.jpg",
-    "likes": 293,
-    "shares": 66,
-    "createdAt": "2024-01-20T14:00:00Z"
+    "title": "Customer Review #20",
+    "description": "Real customer video by RDNE Stock project",
+    "thumbnail": "https://images.pexels.com/videos/6784515/pexels-photo-6784515.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 10,
+    "likes": 322,
+    "shares": 31,
+    "createdAt": "2026-04-27T08:17:35.503Z",
+    "credit": {
+      "author": "RDNE Stock project",
+      "url": "https://www.pexels.com/@rdne",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_020.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6784515/6784515-sd_240_426_24fps.mp4"
   },
   {
     "id": "vid_021",
-    "title": "Desert Dunes",
-    "description": "Golden sand dunes in a vast desert",
-    "url": "https://cdn.pixabay.com/video/2015/08/08/81-135736551_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/14/04/45/elephant-1822636_1280.jpg",
-    "likes": 167,
-    "shares": 41,
-    "createdAt": "2024-01-21T08:30:00Z"
+    "title": "Customer Review #21",
+    "description": "Real customer video by Angela Roma",
+    "thumbnail": "https://images.pexels.com/videos/7316374/pexels-photo-7316374.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 8,
+    "likes": 208,
+    "shares": 45,
+    "createdAt": "2026-05-01T08:17:35.967Z",
+    "credit": {
+      "author": "Angela Roma",
+      "url": "https://www.pexels.com/@angela-roma",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_021.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7316374/7316374-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_022",
-    "title": "River Flow",
-    "description": "A gentle river flowing through rocks",
-    "url": "https://cdn.pixabay.com/video/2020/07/26/45972-444867137_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885_1280.jpg",
-    "likes": 412,
-    "shares": 97,
-    "createdAt": "2024-01-22T11:30:00Z"
+    "title": "Customer Review #22",
+    "description": "Real customer video by Ron Lach",
+    "thumbnail": "https://images.pexels.com/videos/9169673/access-accomplishment-achievement-adult-9169673.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 30,
+    "likes": 132,
+    "shares": 96,
+    "createdAt": "2026-05-07T08:17:37.137Z",
+    "credit": {
+      "author": "Ron Lach",
+      "url": "https://www.pexels.com/@ron-lach",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_022.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/9169673/9169673-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_023",
-    "title": "Neon City Night",
-    "description": "Bright neon lights reflecting on wet streets",
-    "url": "https://cdn.pixabay.com/video/2016/12/30/7090-198122340_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/23/15/48/audience-1853662_1280.jpg",
-    "likes": 578,
-    "shares": 132,
-    "createdAt": "2024-01-23T20:00:00Z"
+    "title": "Customer Review #23",
+    "description": "Real customer video by Pavel Danilyuk",
+    "thumbnail": "https://images.pexels.com/videos/7191510/adult-arts-and-crafts-asian-book-bindings-7191510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 21,
+    "likes": 151,
+    "shares": 36,
+    "createdAt": "2026-04-27T08:17:38.596Z",
+    "credit": {
+      "author": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/@pavel-danilyuk",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_023.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7191510/7191510-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_024",
-    "title": "Clouds Time Lapse",
-    "description": "White clouds racing across the blue sky",
-    "url": "https://cdn.pixabay.com/video/2023/07/27/173141-849265716_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/12/01/20/28/road-1072821_1280.jpg",
-    "likes": 234,
-    "shares": 53,
-    "createdAt": "2024-01-24T09:00:00Z"
+    "title": "Customer Review #24",
+    "description": "Real customer video by Angela Roma",
+    "thumbnail": "https://images.pexels.com/videos/7316363/pexels-photo-7316363.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 9,
+    "likes": 63,
+    "shares": 39,
+    "createdAt": "2026-05-17T08:17:40.293Z",
+    "credit": {
+      "author": "Angela Roma",
+      "url": "https://www.pexels.com/@angela-roma",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_024.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7316363/7316363-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_025",
-    "title": "Aurora Borealis",
-    "description": "Northern lights dancing across the Arctic sky",
-    "url": "https://cdn.pixabay.com/video/2021/08/05/83759-582469411_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg",
-    "likes": 701,
-    "shares": 178,
-    "createdAt": "2024-01-25T00:30:00Z"
+    "title": "Customer Review #25",
+    "description": "Real customer video by Kindel Media",
+    "thumbnail": "https://images.pexels.com/videos/6995104/attractive-beautiful-black-black-female-6995104.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 12,
+    "likes": 396,
+    "shares": 104,
+    "createdAt": "2026-05-03T08:17:42.462Z",
+    "credit": {
+      "author": "Kindel Media",
+      "url": "https://www.pexels.com/@kindelmedia",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_025.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/6995104/6995104-sd_240_426_30fps.mp4"
   },
   {
     "id": "vid_026",
-    "title": "Workspace Setup",
-    "description": "Clean minimal desk setup with morning light",
-    "url": "https://cdn.pixabay.com/video/2020/04/06/35017-406623682_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/11/29/18/15/coffee-2986758_1280.jpg",
-    "likes": 345,
-    "shares": 79,
-    "createdAt": "2024-01-26T07:30:00Z"
+    "title": "Customer Review #26",
+    "description": "Real customer video by Ron Lach",
+    "thumbnail": "https://images.pexels.com/videos/9169681/accomplishment-achievement-adult-box-9169681.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 30,
+    "likes": 289,
+    "shares": 87,
+    "createdAt": "2026-05-18T08:17:42.806Z",
+    "credit": {
+      "author": "Ron Lach",
+      "url": "https://www.pexels.com/@ron-lach",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_026.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/9169681/9169681-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_027",
-    "title": "Gym Workout",
-    "description": "High intensity workout session in a gym",
-    "url": "https://cdn.pixabay.com/video/2016/09/09/5155-182856572_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2016/11/21/14/53/chicken-1845365_1280.jpg",
-    "likes": 456,
-    "shares": 103,
-    "createdAt": "2024-01-27T06:00:00Z"
+    "title": "Customer Review #27",
+    "description": "Real customer video by Ron Lach",
+    "thumbnail": "https://images.pexels.com/videos/9169772/charity-conceptual-diversity-gift-boxes-9169772.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 36,
+    "likes": 132,
+    "shares": 45,
+    "createdAt": "2026-05-16T08:17:43.683Z",
+    "credit": {
+      "author": "Ron Lach",
+      "url": "https://www.pexels.com/@ron-lach",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_027.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/9169772/9169772-sd_226_426_25fps.mp4"
   },
   {
     "id": "vid_028",
-    "title": "Sunset Timelapse",
-    "description": "Full sunset from golden to purple twilight",
-    "url": "https://cdn.pixabay.com/video/2021/06/25/78823-566940804_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2017/09/14/11/07/beach-2749569_1280.jpg",
-    "likes": 589,
-    "shares": 141,
-    "createdAt": "2024-01-28T18:45:00Z"
+    "title": "Customer Review #28",
+    "description": "Real customer video by Angela Roma",
+    "thumbnail": "https://images.pexels.com/videos/7316373/pexels-photo-7316373.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 9,
+    "likes": 525,
+    "shares": 39,
+    "createdAt": "2026-05-10T08:17:45.119Z",
+    "credit": {
+      "author": "Angela Roma",
+      "url": "https://www.pexels.com/@angela-roma",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_028.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7316373/7316373-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_029",
-    "title": "Train Journey",
-    "description": "Scenic train ride through the countryside",
-    "url": "https://cdn.pixabay.com/video/2016/08/04/4631-178498427_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2015/09/09/16/05/forest-931706_1280.jpg",
-    "likes": 267,
-    "shares": 58,
-    "createdAt": "2024-01-29T14:00:00Z"
+    "title": "Customer Review #29",
+    "description": "Real customer video by Pavel Danilyuk",
+    "thumbnail": "https://images.pexels.com/videos/7191504/adolescent-adult-asian-beautiful-7191504.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 23,
+    "likes": 111,
+    "shares": 37,
+    "createdAt": "2026-05-08T08:17:46.635Z",
+    "credit": {
+      "author": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/@pavel-danilyuk",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_029.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7191504/7191504-sd_240_426_25fps.mp4"
   },
   {
     "id": "vid_030",
-    "title": "Skatepark Tricks",
-    "description": "Skaters doing cool tricks at the local park",
-    "url": "https://cdn.pixabay.com/video/2020/03/10/33012-396617773_tiny.mp4",
-    "thumbnail": "https://cdn.pixabay.com/photo/2018/04/05/14/15/flower-3292932_1280.jpg",
-    "likes": 381,
-    "shares": 87,
-    "createdAt": "2024-01-30T16:00:00Z"
+    "title": "Customer Review #30",
+    "description": "Real customer video by Pavel Danilyuk",
+    "thumbnail": "https://images.pexels.com/videos/7191505/adolescent-adult-asian-book-bindings-7191505.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=630",
+    "duration": 20,
+    "likes": 110,
+    "shares": 17,
+    "createdAt": "2026-05-19T08:17:46.778Z",
+    "credit": {
+      "author": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/@pavel-danilyuk",
+      "source": "Pexels.com"
+    },
+    "url": "/videos/vid_030.mp4",
+    "cdnUrl": "https://videos.pexels.com/video-files/7191505/7191505-sd_240_426_25fps.mp4"
   }
 ]

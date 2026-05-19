@@ -80,13 +80,20 @@ function VideoSlide({ video, isActive }: Props) {
   };
 
   const handleShare = async () => {
-    await navigator.clipboard.writeText(`${window.location.href}?v=${video.id}`);
+    const url = `${window.location.href}?v=${video.id}`;
+
+    if (navigator.share) {
+      await navigator.share({ title: video.title, text: video.description, url });
+    } else {
+      await navigator.clipboard.writeText(url);
+      alert("Link copied!");
+    }
+
     await postShare({ videoId: video.id, platform: "copy" });
-    alert("Link copied to clipboard!");
   };
 
   return (
-    <div className="relative w-full h-full bg-black rounded-2xl overflow-hidden">
+    <div className="relative w-full h-full bg-black overflow-hidden">
       {isLoading && (
         <div className="absolute inset-0 flex items-center justify-center z-10 bg-black/50">
           <div className="w-10 h-10 border-4 border-white border-t-transparent rounded-full animate-spin" />

@@ -1,6 +1,7 @@
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
+import path from "path";
 import videosRouter from "./routes/videos";
 import likeRouter from "./routes/like";
 import shareRouter from "./routes/share";
@@ -8,6 +9,9 @@ import shareRouter from "./routes/share";
 const app = express();
 app.use(cors({ origin: process.env.CLIENT_ORIGIN }));
 app.use(express.json());
+
+// Serve local video files as static assets
+app.use("/videos", express.static(path.join(__dirname, "../videos")));
 
 app.use("/api/videos", videosRouter);
 app.use("/api/like", likeRouter);
