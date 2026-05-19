@@ -7,7 +7,7 @@ import likeRouter from "./routes/like";
 import shareRouter from "./routes/share";
 
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_ORIGIN }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN ?? true }));
 app.use(express.json());
 
 // Serve local video files as static assets
